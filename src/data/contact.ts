@@ -7,7 +7,6 @@ export const contact: ContactContent = {
   infoItems: [
     { icon: "Mail", label: "Email", value: "contact@corbinmeier.net" },
     { icon: "MapPin", label: "Location", value: "California, USA" },
-    { icon: "Mailbox", label: "Mailing Address", value: "P.O. Box 1433, Chico, CA" },
     { icon: "Clock", label: "Response Time", value: "< 24 Hours" },
   ],
   formLabels: {
