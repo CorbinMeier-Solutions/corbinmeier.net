@@ -174,9 +174,10 @@ export interface AboutContent {
 }
 
 export interface ContactInfoItem {
-  icon: "Mail" | "MapPin" | "Mailbox" | "Clock";
+  icon: "Mail" | "Phone" | "MapPin" | "Mailbox" | "Clock";
   label: string;
   value: string;
+  href?: string;
 }
 
 export interface ContactFormLabels {

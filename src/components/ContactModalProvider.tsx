@@ -1,6 +1,6 @@
 import React, { useState, ReactNode, useEffect, useCallback, useMemo } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Mail, MapPin, Clock, Mailbox, Save, type LucideIcon } from "lucide-react";
+import { Mail, Phone, MapPin, Clock, Mailbox, Save, type LucideIcon } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { CloudflareTurnstile } from "@/components/CloudflareTurnstile";
 import TurnstileFailureNotice from "@/components/TurnstileFailureNotice";
@@ -15,6 +15,7 @@ import { ContactModalContext } from "./ContactModalContext";
 
 const CONTACT_ICONS: Record<ContactInfoItem["icon"], LucideIcon> = {
   Mail,
+  Phone,
   MapPin,
   Mailbox,
   Clock,
@@ -261,7 +262,13 @@ export default function ContactModalProvider({ children }: { children: ReactNode
                                   {infoItem.label}
                                 </p>
                                 <p className="text-sm font-medium">
-                                  {infoItem.value}
+                                  {infoItem.href ? (
+                                    <a href={infoItem.href} className="inline-block py-1 -my-1">
+                                      {infoItem.value}
+                                    </a>
+                                  ) : (
+                                    infoItem.value
+                                  )}
                                 </p>
                               </div>
                             </div>

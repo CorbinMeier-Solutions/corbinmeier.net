@@ -6,6 +6,7 @@ export const contact: ContactContent = {
     "Ready to bring your project to life? Whether you have a specific requirement or just want to explore possibilities, I'm here to help.",
   infoItems: [
     { icon: "Mail", label: "Email", value: "contact@corbinmeier.net" },
+    { icon: "Phone", label: "Phone", value: "(530) 377-6604", href: "tel:+15303776604" },
     { icon: "MapPin", label: "Location", value: "California, USA" },
     { icon: "Clock", label: "Response Time", value: "< 24 Hours" },
   ],
